@@ -1,0 +1,255 @@
+S.No,Remarks,Category,Course Code R2024,Course Code R2019,Course Title,Prerequisite,Theory Credits,Practical Credits,Total Credits,CGPA / Non - CGPA,Course Type
+1.0,,HS,,19EN102,Technical English,,3.0,1.0,4.0,CGPA,TIP (6 Expts)
+2.0,,HS,SH1101,19EN101,Communicative English,,3.0,1.0,4.0,CGPA,TIP (6 Expts)
+3.0,"Exempted for LE , Any 1 for Regular",HS,,19MS151,Principles of Management,,3.0,0.0,3.0,CGPA,Theory
+4.0,"Exempted for LE , Any 1 for Regular",HS,,19MS152,Total Quality Management,,3.0,0.0,3.0,CGPA,Theory
+5.0,"Exempted for LE , Any 1 for Regular",HS,,19MS153,Management and Quality Principles for Engineering,,3.0,0.0,3.0,CGPA,Theory
+6.0,Exempted for LE,HS,SH7101,22HS101,தமிழர் மரபு/ Heritage of Tamils,,1.0,0.0,1.0,CGPA,Theory (Int Only)
+7.0,Exempted for LE,HS,SH7102,22HS102,தமிழரும் தொழில்நுட்பமும்/ Tamils and Technology,,1.0,0.0,1.0,CGPA,Theory (Int Only)
+8.0,Exempted for LE,BS,SH2201,19MA201,Calculus and Matrix Algebra,,4.0,0.0,4.0,CGPA,Theory
+9.0,Exempted for LE,BS,SH2206,19MA206,Logic and Combinatorics,19MA201,4.0,0.0,4.0,CGPA,Theory
+10.0,,BS,SH2212,19MA212,Algebra and Number Theory,19MA201,4.0,0.0,4.0,CGPA,Theory
+11.0,,BS,,19MA218,Probability and Queueing Theory,19MA201,4.0,0.0,4.0,CGPA,Theory
+12.0,Exempted for LE,BS,,19PH205,Computational Physics,,3.0,1.0,4.0,CGPA,TIP (6 Expts)
+13.0,Exempted for LE,BS,SH4205,19CY205,Principles of Chemistry in Engineering,,3.0,1.0,4.0,CGPA,TIP (6 Expts)
+15.0,Exempted for LE,ES,EC2305,19EE305,"Basic Electrical, Electronics and Measurement Engineering",,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+16.0,Exempted for LE,ES,,19ME302,Engineering Drawing,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+17.0,,ES,,19EC303,Digital Principles and System Design,,3.0,1.0,4.0,CGPA,TIP (6 Expts)
+18.0,Exempted for LE,ES,,19EC307,Communication Engineering,,3.0,0.0,3.0,CGPA,Theory
+20.0,,ES,CS1305,19CS305,Computer Architecture,,3.0,0.0,3.0,CGPA,Theory
+25.0,,PC,CS1404,19CS404,Database Management System and its Applications,19AI301/19AI304/19CS301/19CS302/19CS303,3.0,1.0,4.0,CGPA,TIP (6 Expts)
+26.0,,PC,CS1405,19CS405,Operating System,,3.0,1.0,4.0,CGPA,TIP (6 Expts)
+27.0,,PC,CS1406,19CS406,Computer Networks,,3.0,1.0,4.0,CGPA,TIP (6 Expts)
+28.0,,PC,CS1407,19CS407,Theory of Computation,19MA206,3.0,0.0,3.0,CGPA,Theory
+29.0,,PC,CS1408,19CS408,Software Engineering,,3.0,1.0,4.0,CGPA,TIP (6 Expts)
+30.0,,PC,CS1409,19CS409,Compiler Design,,3.0,1.0,4.0,CGPA,TIP (6 Expts)
+32.0,Option 2,PC,CS3401,19AI401,Fundamentals of Web Technology,,3.0,0.0,3.0,CGPA,Theory
+33.0,Option 2,PC,CS3402,19AI402,Web Technology Laboratory,,0.0,2.0,2.0,CGPA,Practical (10 Expts)
+34.0,Option 3,PC,CS3414,19AI414,Fundamentals of Web Application Development,,3.0,2.0,5.0,CGPA,TIP (10 Expts)
+38.0,,PC,EC1408,19EC408,Microprocessor and Microcontroller,19EC303 / EC1801,3.0,1.0,4.0,CGPA,TIP (6 Expts)
+39.0,,PC,CS1414,19CS414,Mobile Application Development,19CS404/19CS410/19AI401/19AI414  / 19IT404,1.0,2.0,3.0,CGPA,Theory (Int Only) and Practical (10 Expts)
+40.0,,PE (Honours - Vertical 3),CS3303,19AI303,Engineering Mechanics and Product Development,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+41.0,,PE (Honours - Vertical 2),CS3306,19AI306,Object Oriented Programming using C++,19AI304,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+42.0,,PE (Honours - Vertical 2),CS3308,19AI308,Object Oriented Programming using C#,19AI304,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+43.0,,PE (Honours - Vertical 6),CS3403,19AI403,Introduction to Data Science,19CS301,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+44.0,,PE (Honours - Vertical 6),CS3405,19AI405,Fundamentals of Artificial Intelligence,19CS301 / 19AI301 / CS3301,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+45.0,,PE (Honours - Vertical 4),CS3406,19AI406,Digital Image Processing Techniques,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+46.0,,PE (Honours - Vertical 2),CS3407,19AI407,Parallel Computing Architecture,,3.0,1.0,4.0,CGPA,TIP (6 Expts)
+47.0,,PE (Honours - Vertical 6),CS3409,19AI409,Applied Artificial Intelligence,19AI405/19CS301,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+48.0,,PE (Honours - Vertical 6),CS3410,19AI410,Introduction to Machine Learning,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+49.0,,PE (Honours - Vertical 6),CS3411,19AI411,Neural Networks,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+50.0,,PE (Honours - Vertical 4),CS3412,19AI412,Web Data Mining,,3.0,1.0,4.0,CGPA,TIP (6 Expts)
+51.0,,PE (Honours - Vertical 6),CS3413,19AI413,Deep Learning and its Applications,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+52.0,,PE (Honours - Vertical 6),CS3501,19AI501,Applications of Artificial Intelligence,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+53.0,,PE (Honours - Vertical 6),CS3502,19AI502,Applied Natural Language Processing,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+54.0,,PE (Honours - Vertical 6),CS3503,19AI503,Computer Vision,19CS301,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+55.0,,PE (Honours - Vertical 4),CS3504,19AI504,Mobile Robotics,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+56.0,,PE (Honours - Vertical 6),CS3505,19AI505,Reinforcement Learning,19CS301,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+57.0,,PE (Honours - Vertical 6),CS3506,19AI506,Speech Analysis and Processing,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+58.0,,PE (Honours - Vertical 6),CS3507,19AI507,Special Topics in Artificial Intelligence,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+59.0,,PE (Honours - Vertical 6),CS3508,19AI508,Soft Computing Techniques,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+60.0,,PE (Honours - Vertical 4),CS3509,19AI509,Concepts of Virtual And Augmented Reality,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+61.0,,PE (Honours - Vertical 4),CS3510,19AI510,Mobile VR And AI In Unity,19AI410/19CS302 / 19IT404 / 19AI414,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+62.0,,PE (Honours - Vertical 4),CS3511,19AI511,Scientific and Engineering Data Visualization,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+63.0,,PE (Honours - Vertical 4),CS3512,19AI512,NoSQL Database Design,19CS301,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+64.0,,PE (Honours - Vertical 2),CS3513,19AI513,Game Programming,19CS401,2.0,2.0,4.0,CGPA,TIP (10 Expts)
+65.0,,PE (Honours - Vertical 5),CS3514,19AI514,Self Driving Car,19CS301/19AI410 / 19AI414,2.0,2.0,4.0,CGPA,TIP (10 Expts)
+66.0,,PE (Honours - Vertical 6),CS3515,19AI515,Smart Manufacturing Technology,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+67.0,,PE (Honours - Vertical 4),CS3516,19AI516,Big Data Mining and Analysis,19AI408/ 19CS410/19IT405/19AI401 / 19AI414/19IT404,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+68.0,,PE (Honours - Vertical 4),CS3517,19AI517,Business Analytics,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+69.0,,PE (Honours - Vertical 6),CS3518,19AI518,Cognitive Systems,,3.0,0.0,3.0,CGPA,Theory
+70.0,,PE (Honours - Vertical 4),CS3519,19AI519,Distributed Database,19CS404,3.0,0.0,3.0,CGPA,Theory
+71.0,,PE (Honours - Vertical 4),CS3520,19AI520,Data Mining and Warehousing,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+72.0,,PE (Honours - Vertical 6),CS3521,19AI521,Expert Systems,,3.0,0.0,3.0,CGPA,Theory
+73.0,,PE (Honours - Vertical 6),CS3522,19AI522,Knowledge Engineering,19CS410 / 19AI401 / 19AI414 / 19IT404,3.0,0.0,3.0,CGPA,Theory
+74.0,,PE (Honours - Vertical 4),CS3523,19AI523,Mobile Database,,3.0,0.0,3.0,CGPA,Theory
+75.0,,PE (Honours - Vertical 4),CS3524,19AI524,Multimedia Database,19CS410 / 19AI401 / 19AI414 / 19IT404,3.0,0.0,3.0,CGPA,Theory
+76.0,,PE (Honours - Vertical 6),CS3525,19AI525,Video Processing,19CS301,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+77.0,,PE (Honours - Vertical 1),CS3526,19AI526,Information Security and Access Control,19AI527,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+78.0,,PE (Honours - Vertical 1),CS3527,19AI527,Security Assessment and Risk Analysis,,3.0,1.0,4.0,CGPA,TIP (6 Expts)
+79.0,,PE (Honours - Vertical 6),CS3528,19AI528,Advanced Graph Theory and Applications,19CS402,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+80.0,,PE (Honours - Vertical 2),CS3529,19AI529,Advanced Data Structures,19CS401,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+81.0,,PE (Honours - Vertical 5),CS3530,19AI530,Control of Robotic Systems,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+82.0,,PE (Honours - Vertical 1),CS3531,19AI531,Cryptography and Security,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+83.0,,PE (Honours - Vertical 1),CS3532,19AI532,Information Theory for Cyber Security,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+84.0,,PE (Honours - Vertical 5),CS3533,19AI533,Introduction to Robotics,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+85.0,,PE (Honours - Vertical 5),CS3534,19AI534,Kinematics and Dynamics of Robots,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+86.0,,PE (Honours - Vertical 5),CS3535,19AI535,Robotic Sensors,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+87.0,,PE (Honours - Vertical 1),CS3536,19AI536,Steganography and Digital Watermarking,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+88.0,,PE (Honours - Vertical 4),CS3537,19AI537,Computer Graphics for Virtual Reality,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+89.0,,PE (Honours - Vertical 2),CS3538,19AI538,Mathematical Modelling and Computer Aided Engineering,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+90.0,,PE (Honours - Vertical 4),CS3539,19AI539,Mobile User Interface Development,19CS401,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+91.0,,PE (Honours - Vertical 4),CS3540,19AI540,Programming Mobile Devices,19CS401,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+92.0,,PE (Honours - Vertical 4),CS3541,19AI541,Cloud Computing,19CS406,3.0,1.0,4.0,CGPA,TIP (6 Expts)
+93.0,,PE (Honours - Vertical 3),CS3542,19AI542,Agile Software Development,19CS301,3.0,1.0,4.0,CGPA,TIP (6 Expts)
+94.0,,PE (Honours - Vertical 3),CS3543,19AI543,Software Testing,19CS301,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+95.0,,PE (Honours - Vertical 4),CS3544,19AI544,Virtualization and Containerization,19CS405/19CS406,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+96.0,,PE (Honours - Vertical 4),CS3545,19AI545,Modern Web Application Development,19CS410 / 19AI401 / 19AI414 / 19IT404,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+97.0,,PE (Honours - Vertical 4),CS3546,19AI546,Web Server Programming,19CS401,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+98.0,,PE (Honours - Vertical 1),CS3547,19AI547,Blockchain for Business,19CS301,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+99.0,,PE (Honours - Vertical 5),CS3548,19AI548,Robot Programming,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+100.0,,PE (Honours - Vertical 5),CS3549,19AI549,Drone Assembly and Applications,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+101.0,,PE (Honours - Vertical 6),CS3550,19AI550,Artificial Intelligence for Games,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+102.0,,PE (Honours - Vertical 5),CS3551,19AI551,Drone Design and Control,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+103.0,,PE (Honours - Vertical 4),CS3552,19AI552,Web Application User Interface Development,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+104.0,,PE (Honours - Vertical 6),CS4401,19AM401,Time Series Analysis and Forecasting,,3.0,1.0,4.0,CGPA,TIP (6 Expts)
+105.0,,PE (Honours - Vertical 1),CS4406,19AM406,Blockchain and Cryptocurrency,,3.0,0.0,3.0,CGPA,Theory
+106.0,,PE (Honours - Vertical 1),CS4407,19AM407,Cyber Forensics,,3.0,0.0,3.0,CGPA,Theory
+107.0,,PE (Honours - Vertical 6),CS4501,19AM501,Machine Learning for Bioinformatics,,3.0,0.0,3.0,CGPA,Theory
+108.0,,PE (Honours - Vertical 2),CS4502,19AM502,Genetic Algorithms,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+109.0,,PE (Honours - Vertical 4),CS4503,19AM503,Data Modeling,,3.0,0.0,3.0,CGPA,Theory
+110.0,,PE (Honours - Vertical 5),CS4504,19AM504,Brain Computer Interaction,,3.0,0.0,3.0,CGPA,Theory
+111.0,,PE (Honours - Vertical 6),CS4505,19AM505,Statistical Learning Theory,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+112.0,,PE (Honours - Vertical 5),CS4506,19AM506,Sensors and Actuators for IoT,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+113.0,,PE (Honours - Vertical 1),CS4507,19AM507,Security and Trust in IoT,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+114.0,,PE (Honours - Vertical 5),CS4508,19AM508,Introduction to IoT,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+115.0,,PE (Honours - Vertical 5),CS4509,19AM509,Industrial Internet of Things,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+116.0,,PE (Honours - Vertical 5),CS4510,19AM510,Software for Embedded Systems,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+117.0,,PE (Honours - Vertical 5),CS4511,19AM511,IoT Architecture and Protocols,,3.0,0.0,3.0,CGPA,Theory
+118.0,,PE (Honours - Vertical 5),CS4512,19AM512,Arduino for IoT,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+119.0,,PE (Honours - Vertical 5),CS4513,19AM513,Raspberry Pi for IoT,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+120.0,,PE (Honours - Vertical 5),CS4514,19AM514,Motion Planning Techniques,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+121.0,,PE (Honours - Vertical 2),CS4515,19AM515,Advanced Java Programming,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+122.0,,PE (Honours - Vertical 5),CS4516,19AM516,Python Programming for IoT,,3.0,0.0,3.0,CGPA,Theory
+123.0,,PE (Honours - Vertical 5),CS4517,19AM517,Applications of IoT in Robotics,,3.0,0.0,3.0,CGPA,Theory
+124.0,,PE (Honours - Vertical 5),CS4518,19AM518,Programming for IoT Boards,,3.0,0.0,3.0,CGPA,Theory
+125.0,,PE (Honours - Vertical 5),CS4519,19AM519,Design of Smart Cities,,3.0,0.0,3.0,CGPA,Theory
+126.0,,PE (Honours - Vertical 5),CS4520,19AM520,IoT and Multimedia Technology,,3.0,0.0,3.0,CGPA,Theory
+127.0,,PE (Honours - Vertical 5),CS4521,19AM521,Mobile Application Development for IoT,,3.0,0.0,3.0,CGPA,Theory
+128.0,,PE (Honours - Vertical 5),CS4522,19AM522,Open Source Programming for IoT,,3.0,0.0,3.0,CGPA,Theory
+129.0,,PE (Honours - Vertical 1),CS1416,19CS416,Cloud Security,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+130.0,,PE (Honours - Vertical 1),CS1417,19CS417,Ethical Hacking Techniques,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+131.0,,PE (Honours - Vertical 1),CS1418,19CS418,Cyber Law and Compliance,,3.0,0.0,3.0,CGPA,Theory
+132.0,,PE (Honours - Vertical 1),CS1419,19CS419,Digital Forensics and Digital Investigations,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+133.0,,PE (Honours - Vertical 5),CS1420,19CS420,Prototyping of IoT Systems,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+134.0,,PE (Honours - Vertical 4),CS1421,19CS421,Edge Computing,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+135.0,,PE (Honours - Vertical 1),CS1422,19CS422,Security for IoT Systems,,3.0,0.0,3.0,CGPA,Theory
+136.0,,PE (Honours - Vertical 6),CS1501,19CS501,Machine Learning,19MA211 / 19MA212/ 19MA217 / 19MA218 / 19MA207 /,3.0,0.0,3.0,CGPA,Theory
+137.0,,PE (Honours - Vertical 4),CS1502,19CS502,Computer Graphics and Multimedia,19CS401,3.0,0.0,3.0,CGPA,Theory
+138.0,,PE (Honours - Vertical 4),CS1503,19CS503,Developing Web Application in .Net,19CS404/19CS410/19AI401 / 19AI414/19IT404,3.0,0.0,3.0,CGPA,Theory
+139.0,,PE (Honours - Vertical 3),CS1504,19CS504,Software Project Management,19CS408,3.0,0.0,3.0,CGPA,Theory
+140.0,,PE (Honours - Vertical 4),CS1505,19CS505,Service Oriented Architecture,,3.0,0.0,3.0,CGPA,Theory
+141.0,,PE (Honours - Vertical 2),CS1506,19CS506,Multicore Architecture,19CS305,3.0,0.0,3.0,CGPA,Theory
+142.0,,PE (Honours - Vertical 4),CS1507,19CS507,Human Computer Interaction,19CS502/19CS408,3.0,0.0,3.0,CGPA,Theory
+143.0,,PE (Honours - Vertical 2),CS1508,19CS508,Parallel and Distributed Systems,19CS305/19CS401,3.0,0.0,3.0,CGPA,Theory
+144.0,,PE (Honours - Vertical 2),CS1509,19CS509,Graph Theory and Applications,19MA206,3.0,0.0,3.0,CGPA,Theory
+145.0,,PE (Honours - Vertical 4),CS1510,19CS510,Social Network Analysis,19CS501/19CS413,3.0,0.0,3.0,CGPA,Theory
+146.0,,PE (Honours - Vertical 6),CS1511,19CS511,Natural Language Processing,19MA201,3.0,0.0,3.0,CGPA,Theory
+147.0,,PE (Honours - Vertical 6),CS1512,19CS512,Soft Computing,19CS501/19AI410 / 19AI401 / 19AI414,3.0,0.0,3.0,CGPA,Theory
+148.0,,PE (Honours - Vertical 3),CS1513,19CS513,Green Computing,,3.0,0.0,3.0,CGPA,Theory
+149.0,,PE (Honours - Vertical 2),CS1514,19CS514,Network Management Systems,19CS406,3.0,0.0,3.0,CGPA,Theory
+150.0,,PE (Honours - Vertical 1),CS1515,19CS515,Block Chain Architecture and its Use Cases,19CS412,3.0,0.0,3.0,CGPA,Theory
+151.0,,PE (Honours - Vertical 3),CS1516,19CS516,Software Testing and Quality Assurance,,3.0,0.0,3.0,CGPA,Theory
+152.0,,PE (Honours - Vertical 4),CS1517,19CS517,Mobile Computing,19CS406,3.0,0.0,3.0,CGPA,Theory
+153.0,,PE (Honours - Vertical 4),CS1518,19CS518,Game Design and Development,19CS502,3.0,0.0,3.0,CGPA,Theory
+154.0,,PE (Honours - Vertical 6),CS1519,19CS519,Data Science,19CS301/19CS501,3.0,0.0,3.0,CGPA,Theory
+155.0,,PE (Honours - Vertical 4),CS1520,19CS520,Big Data Analytics,19CS411/19CS519,3.0,0.0,3.0,CGPA,Theory
+156.0,,PE (Honours - Vertical 4),CS1521,19CS521,Data Warehousing and Data Mining,19CS404,3.0,0.0,3.0,CGPA,Theory
+157.0,,PE (Honours - Vertical 2),CS1522,19CS522,Advanced Database Management System,19CS404,3.0,1.0,4.0,CGPA,TIP (6 Expts)
+158.0,,PE (Honours - Vertical 4),CS1523,19CS523,Information Retrieval,19AI410/ 19CS501/19CS413 / 19AI414,3.0,0.0,3.0,CGPA,Theory
+159.0,,PE (Honours - Vertical 6),CS1524,19CS524,Deep Learning,19CS501,3.0,0.0,3.0,CGPA,Theory
+160.0,,PE (Honours - Vertical 4),CS1526,19CS526,R Programming,19CS301/19CS303,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+161.0,,PE (Honours - Vertical 5),CS1528,19CS528,Robotics and its Applications,19CS302/19EC408,3.0,0.0,3.0,CGPA,Theory
+162.0,,PE (Honours - Vertical 2),CS1529,19CS529,Quantum Computing,19CS301/19CS303,3.0,0.0,3.0,CGPA,Theory
+163.0,,PE (Honours - Vertical 1),CS1530,19CS530,Cyber Security,19CS412,3.0,0.0,3.0,CGPA,Theory
+164.0,,PE (Honours - Vertical 4),CS1531,19CS531,Virtual Reality,19CS401/19CS301,3.0,0.0,3.0,CGPA,Theory
+165.0,,PE (Honours - Vertical 3),CS1532,19CS532,"Professional Readiness for Innovation, Employability and Entrepreneurship",,0.0,3.0,3.0,CGPA,Practical (10 Expts)
+166.0,,PE (Honours - Vertical 1),CS1533,19CS533,Information Security Intelligence and Analytics using Big Data,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+167.0,,PE (Honours - Vertical 1),CS1534,19CS534,Prevention Methodology for Cybersecurity,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+168.0,,PE (Honours - Vertical 4),CS1535,19CS535,Trusted Network Systems,,3.0,0.0,3.0,CGPA,Theory
+169.0,,PE (Honours - Vertical 1),CS1536,19CS536,Firewalls and Intrusion Detection System,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+170.0,,PE (Honours - Vertical 3),CS1537,19CS537,Secure Software Engineering,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+171.0,,PE (Honours - Vertical 1),CS1538,19CS538,System Security,,3.0,0.0,3.0,CGPA,Theory
+172.0,,PE (Honours - Vertical 1),CS1539,19CS539,Hardware Security,,3.0,0.0,3.0,CGPA,Theory
+173.0,,PE (Honours - Vertical 4),CS1540,19CS540,Fog Computing,,3.0,0.0,3.0,CGPA,Theory
+175.0,,PE (Honours - Vertical 5),CS1542,19CS542,Embedded Board Design,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+176.0,,PE (Honours - Vertical 5),CS1543,19CS543,Embedded Board Manufacturing,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+177.0,,PE (Honours - Vertical 2),CS1544,19CS544,Realtime Operating System,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+178.0,,PE (Honours - Vertical 2),CS1545,19CS545,Open Source Operating System,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+179.0,,PE (Honours - Vertical 2),CS1546,19CS546,Kernel Programming,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+180.0,,PE (Honours - Vertical 1),CS1547,19CS547,Fundamentals of Cryptocurrency,,3.0,0.0,3.0,CGPA,Theory
+181.0,,PE (Honours - Vertical 5),CS1565,19CS565,Robotic Process Automation,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+182.0,,PE (Honours - Vertical 3),CS1566,19CS566,Software Project Management and Version Control,,3.0,0.0,3.0,CGPA,Theory
+183.0,,PE (Honours - Vertical 6),CS1579,19CS579,Generative AI Application Development,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+184.0,,PE (Honours - Vertical 6),CS1568,19CS568,Fine Tuning Large Language Models,,3.0,0.0,3.0,CGPA,Theory
+185.0,,PE (Honours - Vertical 6),CS1569,19CS569,Applied Data Science,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+186.0,,PE (Honours - Vertical 3),CS1570,19CS570,Entrepreneurship and Small Business Development,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+187.0,,PE (Honours - Vertical 3),CS1571,19CS571,Software Development and Operations,,3.0,0.0,3.0,CGPA,Theory
+188.0,,PE (Honours - Vertical 4),CS1572,19CS572,Serverless App Development,,3.0,0.0,3.0,CGPA,Theory
+189.0,,PE (Honours - Vertical 4),CS1573,19CS573,Enterprise Cloud Architecture,,3.0,0.0,3.0,CGPA,Theory
+190.0,,PE (Honours - Vertical 3),CS1574,19CS574,Advanced Class Design and Object-Oriented Techniques,,3.0,0.0,3.0,CGPA,Theory
+191.0,,PE (Honours - Vertical 3),CS1575,19CS575,Low-Code App Development,,3.0,0.0,3.0,CGPA,Theory
+192.0,,PE (Honours - Vertical 4),CS1577,19CS577,Cloud System Administration,,3.0,0.0,3.0,CGPA,Theory
+193.0,,PE (Honours - Vertical 6),CS1578,19CS578,Machine Learning Operations,,3.0,0.0,3.0,CGPA,Theory
+194.0,,PE (Honours - Vertical 5),,19EC414,Embedded Systems,19EC408,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+195.0,,PE (Honours - Vertical 2),,19EC416,Principles of Digital Signal Processing,19EC307,3.0,0.0,3.0,CGPA,Theory
+196.0,,PE (Honours - Vertical 4),EC1503,19EC503,Digital Image Processing,19EC409 / EC1409,3.0,0.0,3.0,CGPA,Theory
+197.0,,PE (Honours - Vertical 4),,19EC508,Ad Hoc and Wireless Sensor Networks,19EC412,3.0,0.0,3.0,CGPA,Theory
+198.0,,PE (Honours - Vertical 2),CS2401,19IT401,Information Technology Essentials,,3.0,1.0,4.0,CGPA,TIP (6 Expts)
+199.0,,PE (Honours - Vertical 4),CS2402,19IT402,Game Development Technologies,,3.0,1.0,4.0,CGPA,TIP (6 Expts)
+200.0,,PE (Honours - Vertical 4),CS2404,19IT404,Web Technology,,3.0,1.0,4.0,CGPA,TIP (6 Expts)
+201.0,,PE (Honours - Vertical 2),CS2405,19IT405,Data Structures using Python,,3.0,1.0,4.0,CGPA,TIP (6 Expts)
+202.0,,PE (Honours - Vertical 4),CS2406,19IT406,Grid and Cloud Computing,,3.0,1.0,4.0,CGPA,TIP (6 Expts)
+203.0,,PE (Honours - Vertical 4),CS2408,19IT408,Distributed Computing,,3.0,0.0,3.0,CGPA,Theory
+204.0,,PE (Honours - Vertical 2),CS2501,19IT501,Information Theory and Coding Techniques,,3.0,0.0,3.0,CGPA,Theory
+205.0,,PE (Honours - Vertical 3),CS2502,19IT502,Enterprise Resource Planning,,3.0,0.0,3.0,CGPA,Theory
+206.0,,PE (Honours - Vertical 4),CS2503,19IT503,User Interface Design,,3.0,0.0,3.0,CGPA,Theory
+207.0,,PE (Honours - Vertical 4),CS2504,19IT504,Information Storage Management,,3.0,0.0,3.0,CGPA,Theory
+208.0,,PE (Honours - Vertical 3),CS2505,19IT505,Software Design Patterns,,3.0,0.0,3.0,CGPA,Theory
+209.0,,PE (Honours - Vertical 5),CS2506,19IT506,E-Learning Techniques,,3.0,0.0,3.0,CGPA,Theory
+210.0,,PE (Honours - Vertical 2),CS2508,19IT508,TCP/IP Design and Implementation,,3.0,0.0,3.0,CGPA,Theory
+211.0,,PE (Honours - Vertical 2),CS2509,19IT509,Advanced Algorithms,,3.0,0.0,3.0,CGPA,Theory
+212.0,,PE (Honours - Vertical 1),CS2510,19IT510,Ethical Hacking,,3.0,0.0,3.0,CGPA,Theory
+213.0,,PE (Honours - Vertical 4),CS2511,19IT511,DHTML and XML,,3.0,0.0,3.0,CGPA,Theory
+214.0,,PE (Honours - Vertical 4),CS2512,19IT512,E-Commerce,,3.0,0.0,3.0,CGPA,Theory
+215.0,,PE (Honours - Vertical 2),CS2513,19IT513,Free Open Source Software,,3.0,0.0,3.0,CGPA,Theory
+216.0,,PE (Honours - Vertical 2),CS2514,19IT514,Real Time Operating Systems,,3.0,0.0,3.0,CGPA,Theory
+217.0,,PE (Honours - Vertical 3),CS2515,19IT515,Software Agents,,3.0,0.0,3.0,CGPA,Theory
+218.0,,PE (Honours - Vertical 4),CS2516,19IT516,Business Intelligence and Analytics,,3.0,0.0,3.0,CGPA,Theory
+219.0,,PE,CS3562,19AI562,Oracle Cloud Infrastructure and Operation,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+220.0,,PE,CS3563,19AI563,Oracle Cloud Infrastructure AI Foundations,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+221.0,,PE,CS3565,19AI565,Oracle Autonomous Database and Oracle Machine Learning Essentials,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+223.0,,PE,CS3566,19AI566,Business Intelligence on Oracle Cloud,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+224.0,,PE,CS3567,19AI567,Database Developer on Oracle Cloud (APEX),,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+225.0,,PE,CS3568,19AI568,Application Development on Oracle Cloud,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+226.0,,PE,CS3569,19AI569,Java 11 Development on Oracle Cloud,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+227.0,,PE,CS3570,19AI570,Java 17 Development on Oracle Cloud,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+228.0,,PE,CS3571,19AI571,SQL on Oracle Cloud,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+229.0,,PE,CS3572,19AI572,PL_SQL on Oracle Cloud,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+230.0,,PE,CS3573,19AI573,MySQL for Data Scientist,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+231.0,,PE,CS3574,19AI574,Administer MySQL on Oracle Cloud,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+232.0,,PE,CS3575,19AI575,Build MySQL Database for Applications on Oracle Cloud,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+234.0,,PE,CS3602,19AI602,CISCO Networking Certification,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+235.0,,PE,CS3603,19AI603,Pega Platform,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+236.0,,PE,CS3604,19AI604,Rust Programming Language,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+237.0,,PE,CS3605,19AI605,Quantum Computing,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+238.0,,PE,CS1580,19CS580,Enterprise Cyber Security and Threat Detection,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+239.0,,PE,CS1581,19CS581,Network Infrastructure and Protocols,,2.0,1.0,3.0,CGPA,TIP (6 Expts)
+240.0,,PE,CS1582,19CS582,Enterprise Networking and Network Security,,3.0,1.0,4.0,CGPA,TIP (6 Expts)
+241.0,,PE,CS1583,19CS583,"Network Switching, Routing and Wireless Technologies",,3.0,1.0,4.0,CGPA,TIP (6 Expts)
+242.0,,OE,XXXXXX,19XXXXX,Open Electives,,0.0,0.0,0.0,CGPA,Theory
+244.0,,EEC,CS1701,19CS701,Mini Project,,0.0,2.0,2.0,CGPA,Project
+245.0,,EEC,CS1702,19CS702,Project Work Phase I,,0.0,2.0,2.0,CGPA,Project (Int Only)
+,,EEC,CS1703,19CS703,Project Work Phase II,19CS702,0.0,6.0,6.0,CGPA,Project
+,Any 1,EEC,,19EY701,Soft Skills,,0.0,1.0,1.0,CGPA,Practical (6 Expts)
+,Any 1,EEC,SH6708,19EY708,Career Development Skills,NIL,1.0,0.0,1.0,CGPA,Theory (Int Only)
+,Any 1,EEC,,19EY702,Creative Skills for Communication,,0.0,1.0,1.0,CGPA,Practical (6 Expts)
+,Any 1,EEC,SH6709,19EY709,Reasoning Ability,NIL,1.0,0.0,1.0,CGPA,Theory (Int Only)
+,Option 1,EEC,,19EY703,System of Numerical and Logical Terminologies,,0.0,1.0,1.0,CGPA,Practical (6 Expts)
+,Option 1,EEC,,19EY704,Advanced Quantitative and Logical Reasoning,,0.0,1.0,1.0,CGPA,Practical (6 Expts)
+,Option 2,EEC,SH6710,19EY710,Quantitative Ability I,NIL,1.0,0.0,1.0,CGPA,Theory (Int Only)
+,Option 2,EEC,SH6711,19EY711,Quantitative Ability II,SH6710 /19EY710,1.0,0.0,1.0,CGPA,Theory (Int Only)
+,Any 1,EEC,,19EY705,Employment Enhancement Skills,,0.0,1.0,1.0,CGPA,Practical (6 Expts)
+,Any 1,EEC,SH6712,19EY712,Employment Enrichment Skills,19EY702 / 19EY709 / SH6709,1.0,0.0,1.0,CGPA,Theory (Int Only)
+,Any 1,EEC,,19EY706,Company Specific Assessments For Employability,,0.0,1.0,1.0,CGPA,Practical (6 Expts)
+,Any 1,EEC,SH6713,19EY713,Placement Readiness Assessment,19EY704 / 19EY711/SH6711,1.0,0.0,1.0,CGPA,Theory (Int Only)
+,,EEC,SH6707,19EY707,Paper Publication,,0.0,0.0,1.0,NON-CGPA,Experiential Learning (Int Only)
+,,MC,,19MC801,Professional Ethics,,0.0,0.0,0.0,NON - CGPA,Theory (Int Only)
+,,MC,,19MC802,Environmental Science,,0.0,0.0,0.0,CGPA,Theory (Int Only)
+,,MC,,19MC803,Constitution of India,,0.0,0.0,0.0,CGPA,Theory (Int Only)
+,,MC,,19MC804,Internship/Entrepreneurship/Consultancy,,0.0,0.0,2.0,NON-CGPA,Experiential Learning (Int Only)
+,,MC,,19MC805,Inplant Training,,0.0,0.0,1.0,Non - CGPA,Experiential Learning (Int Only)
+,Any 1,MC,SH6803,19MC807,National Service Scheme,,0.0,0.0,0.0,NON-CGPA,Experiential Learning (Int Only)
+,Any 1,MC,SH8807,19MC808,National Sports Organization,,0.0,0.0,0.0,NON-CGPA,Experiential Learning (Int Only)
+,Any 1,MC,SH8808,19MC809,Youth Red Cross,,0.0,0.0,0.0,NON-CGPA,Experiential Learning (Int Only)
+,,PE,CS3553,19AI553,Advanced Java Web Applications,19AI307,2.0,1.0,3.0,CGPA,TIP (6 Expts)

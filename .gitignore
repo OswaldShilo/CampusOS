@@ -1,0 +1,17 @@
+# Exclude directories
+techwithtim/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
