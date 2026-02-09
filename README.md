@@ -2,6 +2,8 @@
 
 CampusOS is a student-centric campus ERP system designed to automate academic workflows, streamline OD management, and provide AI-assisted support for students, faculty, and administrators.
 
+<div class="tenor-gif-embed" data-postid="11943750814584234559" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/trabajando-r%C3%A1pido-trabajando-working-work-metalfamily-gif-11943750814584234559">Trabajando Rápido Working Sticker</a>from <a href="https://tenor.com/search/trabajando+r%C3%A1pido-stickers">Trabajando Rápido Stickers</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+
 ## 🏗️ System Architecture
 
 | Layer | Technology |
